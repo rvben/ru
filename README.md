@@ -15,7 +15,15 @@ A tool for updating Python and Node.js package dependencies. RU automatically up
 
 ## Installation
 
-### Install via Go (recommended)
+### Homebrew
+
+```sh
+brew install rvben/tap/ru
+```
+
+Homebrew builds from source and installs Go as a build dependency.
+
+### Install via Go
 ```bash
 go install github.com/rvben/ru/cmd/ru@v0.1.93
 ```
