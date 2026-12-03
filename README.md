@@ -1,5 +1,7 @@
 # RU (Requirements Updater)
 
+> **Deprecated.** RU is no longer actively maintained. Use [upd](https://github.com/rvben/upd) for dependency updates.
+
 A tool for updating Python and Node.js package dependencies. RU automatically updates your requirements files to the latest package versions while respecting versioning constraints.
 
 ## Features
