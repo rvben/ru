@@ -8,7 +8,11 @@ build:
 	go build -ldflags "-X main.version=${VERSION}" -o bin/ru ./cmd/ru
 
 test:
-	go test -v ./...
+	go test -v $(TEST_FLAGS) ./...
+
+.PHONY: ci
+ci: check
+	$(MAKE) test TEST_FLAGS=-short
 
 clean:
 	go clean
@@ -18,7 +22,6 @@ fmt:
 
 check:
 	go vet ./...
-	go list -json ./... | grep -v /vendor/ | xargs -n 1 go vet
 
 doc:
 	go doc -all ./...
