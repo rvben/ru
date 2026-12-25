@@ -1,0 +1,10 @@
+[project]
+branch = "main"
+
+[changelog]
+unconventional = "exclude"
+
+# Run the same checks as CI (make ci) so preflight matches it.
+[checks]
+lint_command = "make check"
+test_command = "make test TEST_FLAGS=-short"
